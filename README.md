@@ -19,13 +19,20 @@
 | 項目 | 内容 |
 |---|---|
 | マイコン | Arduino UNO(回路図より) |
-| 超音波センサー | Trig D12 / Echo D13(スライドのコードより) |
+| 超音波センサー | Trig D12 / Echo D11(コードより。スライドではEcho D13) |
 | サーボ用電源 | 単3電池×4 |
 | 主電源 | ACアダプタ |
 
 ## 回路図・配線
 
 ![circuit.png](docs/circuit.png)
+
+## プログラム
+
+- [`firmware/QWPR/QWPR.ino`](firmware/QWPR/QWPR.ino)
+- 超音波センサーのピンはコードではTrig D12 / Echo D11
+
+再ビルドは未確認。
 
 ## ギャラリー
 
